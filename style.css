@@ -1,0 +1,197 @@
+body {
+    background: #fafafa;
+    padding-top: 54px;
+    font-size: 1.15rem;
+}
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.logo {
+    margin-left: 0;
+}
+@media (min-width: 992px) {
+    .logo {
+        margin-left: 192px;
+    }
+}
+.search-bar {
+    max-width: 200px;
+    width: 100%;
+}
+@media (max-width: 768px) {
+    .search-bar {
+        display: none !important;
+    }
+}
+.search-bar input::placeholder {
+    background: url('assets/search.svg') no-repeat left center;
+    background-size: 16px 16px;
+    padding-left: 28px;
+    color: #fc4e8b;
+    opacity: 1;
+}
+.middlearea {
+    max-height: 200px !important;
+}
+.stickysidebar {
+    position: sticky;
+    top: 70px;
+}
+.rightpanel {
+    background: #fff;
+    border: none;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+    border-radius: 8px;
+}
+.rightpanel a {
+    float: right;
+}
+
+.card {
+    margin-bottom: 3rem;
+    border-radius: 20px;
+    padding-bottom: 0.7rem;
+}
+.card-header {
+    background-color: #fff;
+    border: none;
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.7rem; 
+}
+.card-footer {
+    background-color: #fff;
+    border: none;
+    padding: 1rem 1.5rem;
+}
+
+/* Navbar ikonları ve profil */
+.menu i {
+    font-size: 2.1rem;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.menu img.profile-pic {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+.logo img {
+    height: 48px;
+}
+
+
+/* Hikaye (story) profil fotoğrafları ve isimleri */
+.middlearea img {
+    width: 80px !important;
+    height: 80px !important;
+}
+.middlearea span {
+    font-size: 1.15rem !important;
+    margin-top: 0.7rem;
+    font-weight: 600;
+}
+
+/* Arama kutusu */
+.search-bar input {
+    height: 52px !important;
+    font-size: 1.25rem !important;
+    padding-left: 2.5rem !important;
+}
+
+.card-header img {
+    width: 56px;
+    height: 56px;
+}
+.card-header span {
+    font-size: 1.25rem;
+    margin-left: 0.7rem;
+}
+.card-header i {
+    font-size: 1.8rem;
+}
+.card-img-top {
+    max-height: 540px;
+    object-fit: cover;
+    margin-bottom: 1.2rem;
+}
+.card-body {
+    padding: 1.5rem 1.5rem 0.7rem 1.5rem;
+}
+.card-body i {
+    font-size: 2rem;
+    margin-right: 1.5rem;
+}
+.card-body i:last-child {
+    margin-left: auto;
+    margin-right: 0;
+}
+.card-body p {
+    font-size: 1.18rem;
+    margin-bottom: 0.7rem;
+}
+.card-body .post-actions {
+    margin-bottom: 2.2rem !important;
+}
+.card-footer input {
+    font-size: 1.1rem;
+    height: 46px;
+}
+.card-footer button {
+    font-size: 1.1rem;
+}
+.card-body p:last-child {
+    margin-top: 1.4rem;
+    margin-bottom: 0.7rem;
+}
+.card-body p.text-muted {
+    margin-top: 1.4rem;
+    margin-bottom: 0.7rem;
+    font-size: 1.05em;
+}
+
+.middlearea {
+    margin-bottom: 2.5rem;
+    max-height: 220px !important;
+}
+.card {
+    margin-bottom: 3rem;
+    border-radius: 20px;
+    padding-bottom: 0.7rem;
+}
+.card .carousel {
+    margin-bottom: 1.5rem;
+}
+.icon-btn {
+    background: none;
+    border: none;
+    padding: 0.3rem 0.7rem;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.icon-btn:hover, .icon-btn:focus {
+    background: #f2f2f2;
+    color: #262626;
+}
+.icon-btn:focus,
+.icon-btn:active {
+    background: transparent !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+.icon-btn i {
+    pointer-events: none;
+}
